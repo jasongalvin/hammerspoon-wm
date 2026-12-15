@@ -2,6 +2,8 @@
 
 Personal keyboard window manager built on [Hammerspoon](https://www.hammerspoon.org/), replacing SizeUp. Shortcuts match SizeUp's defaults.
 
+This is my personal config, shared as-is: feel free to borrow from it, but no support or contributions are expected.
+
 ## Shortcuts
 
 | Keys | Action |
@@ -37,3 +39,7 @@ Grant Hammerspoon **Accessibility** access in System Settings ▸ Privacy & Secu
 ## Not ported from SizeUp
 
 - Move window to adjacent Space (⌃⌘ arrows): macOS no longer lets tools move windows between Spaces reliably.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
