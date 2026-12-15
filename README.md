@@ -8,7 +8,7 @@ Personal keyboard window manager built on [Hammerspoon](https://www.hammerspoon.
 |---|---|
 | ⌃⌥⌘ ← / → / ↑ / ↓ | Left / right / top / bottom half |
 | ⌃⌥⌘ M | Maximize |
-| ⌃⌥⌘ C | Center (keeps size) |
+| ⌃⌥⌘ C | Center (keeps size; a maximized window becomes a centered 3/4-width column) |
 | ⌃⌥⇧ ← / ↑ / ↓ / → | Upper-left / upper-right / lower-left / lower-right quarter |
 | ⌃⌥ → / ← | Move window to next / previous monitor |
 | ⌃⌥⌘ / | Snap back (undo last move) |
