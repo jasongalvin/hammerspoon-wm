@@ -27,7 +27,7 @@ function M.start()
   M.item = hs.menubar.new(true, "hammerspoon-wm")
   -- Larger glyph than the default menu bar font (~14pt).
   M.item:setTitle(hs.styledtext.new("◧", {
-    font = { name = ".AppleSystemUIFont", size = 26 },
+    font = { name = ".AppleSystemUIFont", size = 22 },
     baselineOffset = -2,
   }))
   M.item:setTooltip("Window manager")
