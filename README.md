@@ -8,6 +8,7 @@ Personal keyboard window manager built on [Hammerspoon](https://www.hammerspoon.
 |---|---|
 | ⌃⌥⌘ ← / → / ↑ / ↓ | Left / right / top / bottom half |
 | ⌃⌥⌘ M | Maximize |
+| ⌃⌥⌘ C | Center (keeps size) |
 | ⌃⌥⇧ ← / ↑ / ↓ / → | Upper-left / upper-right / lower-left / lower-right quarter |
 | ⌃⌥ → / ← | Move window to next / previous monitor |
 | ⌃⌥⌘ / | Snap back (undo last move) |
@@ -35,5 +36,4 @@ Grant Hammerspoon **Accessibility** access in System Settings ▸ Privacy & Secu
 
 ## Not ported from SizeUp
 
-- Center (⌃⌥⌘ C): disabled in SizeUp settings.
 - Move window to adjacent Space (⌃⌘ arrows): macOS no longer lets tools move windows between Spaces reliably.

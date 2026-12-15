@@ -39,6 +39,11 @@ function M.snapBack(win)
   win:setFrame(frame)
 end
 
+function M.center(win)
+  remember(win)
+  win:centerOnScreen(nil, true) -- keep size, stay fully on screen
+end
+
 function M.toScreen(win, which)
   local screen = win:screen()
   local target = (which == "next") and screen:next() or screen:previous()
@@ -93,6 +98,7 @@ function M.start()
     bind(action, withFocused(function(win) M.moveToUnit(win, action.unit) end))
   end
 
+  bind(config.center,      withFocused(M.center))
   bind(config.snapBack,    withFocused(M.snapBack))
   bind(config.nextMonitor, withFocused(function(win) M.toScreen(win, "next") end))
   bind(config.prevMonitor, withFocused(function(win) M.toScreen(win, "prev") end))
