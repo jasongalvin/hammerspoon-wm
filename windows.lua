@@ -39,23 +39,10 @@ function M.snapBack(win)
   win:setFrame(frame)
 end
 
--- True if the window (nearly) fills its screen. Some apps, like Terminal,
--- size in character steps, so allow a small gap.
-local function isMaximized(win)
-  local f, s = win:frame(), win:screen():frame()
-  local slack = 40
-  return f.w >= s.w - slack and f.h >= s.h - slack
-end
-
+-- Centered column: 3/4 of the screen width, full height.
 function M.center(win)
   remember(win)
-  if isMaximized(win) then
-    -- Centering a full-screen-size window does nothing, so shrink it to a
-    -- centered column: 3/4 of the width, full height.
-    win:moveToUnit({ 0.125, 0, 0.75, 1 })
-  else
-    win:centerOnScreen(nil, true) -- keep size, stay fully on screen
-  end
+  win:moveToUnit({ 0.125, 0, 0.75, 1 })
 end
 
 function M.toScreen(win, which)

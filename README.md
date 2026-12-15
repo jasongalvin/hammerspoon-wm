@@ -10,7 +10,7 @@ This is my personal config, shared as-is: feel free to borrow from it, but no su
 |---|---|
 | ⌃⌥⌘ ← / → / ↑ / ↓ | Left / right / top / bottom half |
 | ⌃⌥⌘ M | Maximize |
-| ⌃⌥⌘ C | Center (keeps size; a maximized window becomes a centered 3/4-width column) |
+| ⌃⌥⌘ C | Center: 3/4 width, full height |
 | ⌃⌥⇧ ← / ↑ / ↓ / → | Upper-left / upper-right / lower-left / lower-right quarter |
 | ⌃⌥ → / ← | Move window to next / previous monitor |
 | ⌃⌥⌘ / | Snap back (undo last move) |

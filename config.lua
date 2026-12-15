@@ -24,7 +24,7 @@ M.actions = {
   { name = "Lower right",  mods = "quarters", key = "right", unit = { 0.5, 0.5, 0.5, 0.5 } },
 }
 
-M.center      = { mods = "halves",  key = "c" }      -- center on screen, keep size
+M.center      = { mods = "halves",  key = "c" }      -- centered column, 3/4 width, full height
 M.snapBack    = { mods = "halves",  key = "/" }      -- undo last move (SizeUp "Snap Back")
 M.nextMonitor = { mods = "monitor", key = "right" }
 M.prevMonitor = { mods = "monitor", key = "left" }
