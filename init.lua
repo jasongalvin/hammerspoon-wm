@@ -6,6 +6,7 @@ hs.menuIcon(false)   -- hide Hammerspoon's own icon; ours has its menu items
 
 require("windows").start()
 require("menubar").start()
+require("wallpaper").start() -- does nothing unless turned on
 
 -- Reload automatically when a .lua file in the repo changes.
 local realDir = hs.fs.pathToAbsolute(hs.configdir)

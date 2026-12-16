@@ -42,4 +42,13 @@ M.layouts = {
   },
 }
 
+-- Bing's daily photo as wallpaper. `enabled` is only the starting value: once
+-- you use the on/off item in the menu bar, that choice is remembered instead.
+M.wallpaper = {
+  enabled = false,
+  folder = os.getenv("HOME") .. "/Pictures/Bing Daily",
+  keep = 30,           -- number of photos to keep
+  checkEveryHours = 3,
+}
+
 return M

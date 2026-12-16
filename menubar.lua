@@ -2,6 +2,7 @@
 
 local config = require("config")
 local windows = require("windows")
+local wallpaper = require("wallpaper")
 
 local M = {}
 
@@ -12,6 +13,19 @@ local function buildMenu()
       title = layout.name,
       fn = function() windows.applyLayout(layout) end,
     })
+  end
+  table.insert(items, { title = "-" })
+  local wallpaperOn = wallpaper.isEnabled()
+  table.insert(items, {
+    title = "Bing daily wallpaper",
+    checked = wallpaperOn,
+    fn = function() wallpaper.setEnabled(not wallpaperOn) end,
+  })
+  if wallpaperOn then
+    if wallpaper.caption() then
+      table.insert(items, { title = wallpaper.caption(), disabled = true, indent = 1 })
+    end
+    table.insert(items, { title = "Next photo", indent = 1, fn = wallpaper.next })
   end
   table.insert(items, { title = "-" })
   table.insert(items, { title = "Reload config", fn = hs.reload })
